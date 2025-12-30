@@ -27,7 +27,5 @@ An intelligent document interaction tool that uses **Retrieval-Augmented Generat
 3. **Configure Environment:** Create a `.env` file and add your `GROQ_API_KEY`.
 4. **Run the App:** `streamlit run src/app.py`
 
-## 👥 Contributors
-* **[Your Name]** - Lead Developer
-* **[Teammate 1]** - [Role]
-* **[Teammate 2]** - [Role]
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/fdf44dc7-2771-4d44-94a8-db645b5aca27" /> <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/8feaffe3-d2b6-4e9b-82e9-2a53511c9dc0" />
+
